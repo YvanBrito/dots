@@ -1,0 +1,91 @@
+[gd_scene load_steps=4 format=3 uid="uid://bf7raxbxgjpuy"]
+
+[ext_resource type="Script" uid="uid://co65qjma0bnxn" path="res://cell.gd" id="1_yh0nt"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_yh0nt"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_gwrgs"]
+
+[node name="Panel" type="Panel"]
+custom_minimum_size = Vector2(80, 80)
+script = ExtResource("1_yh0nt")
+
+[node name="Up" type="TextureRect" parent="."]
+visible = false
+modulate = Color(0, 0, 1, 1)
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 36.0
+offset_top = -40.0
+offset_right = -36.0
+offset_bottom = 4.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("CanvasTexture_yh0nt")
+
+[node name="Down" type="TextureRect" parent="."]
+visible = false
+modulate = Color(0, 0, 1, 1)
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 36.0
+offset_top = -4.0
+offset_right = -36.0
+offset_bottom = 40.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("CanvasTexture_yh0nt")
+
+[node name="Left" type="TextureRect" parent="."]
+visible = false
+modulate = Color(0, 0, 1, 1)
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -4.0
+offset_right = -36.0
+offset_bottom = 4.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("CanvasTexture_yh0nt")
+
+[node name="Right" type="TextureRect" parent="."]
+visible = false
+modulate = Color(0, 0, 1, 1)
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 36.0
+offset_top = -4.0
+offset_bottom = 4.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("CanvasTexture_yh0nt")
+
+[node name="Dot" type="TextureRect" parent="."]
+visible = false
+modulate = Color(0, 0, 1, 1)
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -40.0
+offset_bottom = 40.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("CanvasTexture_gwrgs")
+
+[connection signal="gui_input" from="." to="." method="_on_gui_input"]
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]
